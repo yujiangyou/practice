@@ -1,0 +1,19 @@
+﻿# Windows
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# Build / Dependency
+node_modules/
+dist/
+build/
+*.pyc
+__pycache__/
